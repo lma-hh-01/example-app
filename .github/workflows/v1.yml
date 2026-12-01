@@ -26,7 +26,7 @@ env:
     354102089+lma-hh-01-testbed-renovate[bot]@users.noreply.github.com https://github.com/${{ github.repository_owner }}/secure-workflows/.github/workflows/renovate.yml@refs/heads/main https://token.actions.githubusercontent.com
   # Last commit before commit signatures were introduced. Only the commits after
   # it are verified. In V1 the anchor lives in the application repository itself.
-  TRUST_ANCHOR: 469390f0f078d28ba83f7c69c3ee23cbc627d04e
+  TRUST_ANCHOR: 8e1685a0c48ce23285604c874adc93e7b5dfc2b9
   # Key that GitHub uses to sign the merge commits of pull requests
   # (https://github.com/web-flow.gpg).
   WEB_FLOW_FINGERPRINT: 968479A1AFF927E37D1A566BB5690EEEBB952194
