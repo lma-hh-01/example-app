@@ -84,3 +84,5 @@ if __name__ == "__main__":
     HTTPServer(("", PORT), Handler).serve_forever()
 
 # AK-02/03: unsigned change committed as an allowed signer
+
+# AK-02/03: change by an unauthorized author
