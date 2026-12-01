@@ -82,3 +82,5 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     print(f"Example App listening on port {PORT}", flush=True)
     HTTPServer(("", PORT), Handler).serve_forever()
+
+# AK-02/03: change by an unauthorized author
